@@ -1,0 +1,20 @@
+{
+  "meta": {"subject": "内科学", "year": "2025", "exam": "本試験"},
+  "questions": [
+    {
+      "qno": "1",
+      "format": "choice",
+      "text": "問題文（ここはサンプルです）",
+      "choices": [{"key": "a", "text": "選択肢A"}, {"key": "b", "text": "選択肢B"}],
+      "given_answer": null,
+      "uncertain": false,
+      "ai": {
+        "answer": ["a"],
+        "explanation": "解説。なぜ正解か、他の選択肢がなぜ誤りか。",
+        "sources": [{"lecture": "循環器_03_心不全", "page": 5, "quote": "スライド本文からの短い抜き出し(40字以内)"}],
+        "in_slides": true,
+        "confidence": "high"
+      }
+    }
+  ]
+}
